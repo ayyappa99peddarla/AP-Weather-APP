@@ -61,7 +61,7 @@ function App() {
   const [compareCity, setCompareCity] = useState('');
   const [compareWeather, setCompareWeather] = useState(null);
 
-  const API_KEY = 'e68730cc49fac5df720955333690fc7a';
+  const API_KEY = ';
 
   useEffect(() => {
     const savedHistory = localStorage.getItem('weatherSearchHistory');
